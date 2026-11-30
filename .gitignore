@@ -15,6 +15,7 @@ dist
 dist-ssr
 .output/
 /downloaded/
+/download/
 .vinxi
 .tanstack/**
 .nitro
